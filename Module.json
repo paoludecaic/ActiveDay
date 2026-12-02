@@ -1,0 +1,5 @@
+{
+    "title": "{uuid}",
+    "date": "{YYYY-MM-DD-HH}",
+    "msg": "{GitHub_Active_Day_MSG}"
+}
