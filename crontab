@@ -1,0 +1,1 @@
+0 11,23 * * * cd /home/cc/mnt/opt/ActiveDay && eval "$(ssh-agent -s)" >/dev/null && ssh-add /home/cc/.ssh/id_ed25519 >/dev/null 2>&1 && ./ActiveDay.sh >> /home/cc/mnt/opt/ActiveDay/cron.log 2>&1
