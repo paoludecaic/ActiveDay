@@ -28,6 +28,7 @@ rm -f "${Active_log}"
 echo "${DATE_STR} 已移除打卡日志文件: ${Active_log}" >> ./logs.log
 
 sleep 5
-git add ./logs.log
+git add -u "${Active_log}" ./logs.log
 git commit -m "chore: 移除打卡日志文件，保持仓库整洁" || true
 git push origin master || true
+
